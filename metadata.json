@@ -1,0 +1,6 @@
+{
+  "name": "LocalMesh",
+  "description": "A local-first LLM AI workspace for PC and mobile devices connected over your network, with streaming chat, QR pairing, and Ollama/LM Studio/Gemini support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
