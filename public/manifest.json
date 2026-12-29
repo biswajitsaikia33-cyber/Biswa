@@ -2,25 +2,12 @@
   "background_color": "#ffffff",
   "dir": "ltr",
   "display": "standalone",
-  "name": "Assamese AI",
+  "name": "biswajitsaikia33-cyber.github",
   "orientation": "any",
   "scope": "/",
-  "short_name": "github",
+  "short_name": "biswajitsaikia33-cyber.github",
   "start_url": "/",
   "theme_color": "#ffffff",
-  "icons": [
-    {
-      "src": "https://github.com/favicon.ico",
-      "type": "image/x-icon",
-      "sizes": "32x32",
-      "isSquare": true,
-      "isPng": false,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 32,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": false
-    }
-  ]
+  "id": "BISWAJIT SAIKIA",
+  "description": "Assamese AI"
 }
